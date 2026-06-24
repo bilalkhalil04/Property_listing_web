@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wealthome</title>
+    <meta name="title" content="Wealthome" />
+    <meta name="description" content="This is a Real Estate Website" />
+
+    <link rel="shortcut icon" href="#" type="image/svg+xml" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0..1,0" />
+    <link rel="stylesheet" href="style.css" />
+
+    
+</head>
+<body>
+
+    <!-- ========== HEADER ========== -->
+    <header class="header" data-header>
+        <div class="container">
+            <a href="#" class="logo">
+                <img src="./assets/images/logo.png" width="190" height="auto" alt="Wealthome logo" />
+            </a>
+
+            <nav class="navbar" data-navbar>
+                <ul class="navbar-list">
+                    <li><a href="#" class="nav-link active">Home</a></li>
+                    <li><a href="#" class="nav-link">Rent</a></li>
+                    <li><a href="#" class="nav-link">Sell</a></li>
+                    <li><a href="#" class="nav-link">Buy</a></li>
+                    <li><a href="#" class="nav-link">About</a></li>
+                </ul>
+                <div class="navbar-wrapper">
+                    <a href="#" class="btn-link">Login</a>
+                    <a class="btn-fill">Get Started</a>
+                </div>
+            </nav>
+
+            <button class="toggle-nav" aria-label="toggle navbar" data-toggle>
+                <span class="material-symbols-rounded open">menu</span>
+                <span class="material-symbols-rounded close">close</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- ========== HERO ========== -->
+        <section class="hero">
+            <div class="container hero-content">
+                <h1>Find a place where you can be yourself.</h1>
+                <p>If you're looking for a place where you can be yourself, don't give up. Keep searching until you find a place that feels like home.</p>
+
+                <div class="hero-tabs" data-tabs>
+                    <span class="tab active" data-tab="buy">Buy</span>
+                    <span class="tab" data-tab="sell">Sell</span>
+                    <span class="tab" data-tab="rent">Rent</span>
+                </div>
+
+                <div class="search-grid">
+                    <div class="search-item">
+                        <span class="material-symbols-rounded">real_estate_agent</span>
+                        <select>
+                            <option>Property type</option>
+                            <option>Any</option>
+                            <option>Houses</option>
+                            <option>Apartments</option>
+                            <option>Villa</option>
+                            <option>Townhome</option>
+                            <option>Bungalow</option>
+                            <option>Loft</option>
+                        </select>
+                    </div>
+                    <div class="search-item">
+                        <span class="material-symbols-rounded">gite</span>
+                        <select>
+                            <option>Any</option>
+                            <option>Houses</option>
+                            <option>Apartments</option>
+                        </select>
+                    </div>
+                    <div class="search-item">
+                        <span class="material-symbols-rounded">location_on</span>
+                        <input type="text" placeholder="Street, City, Zip..." />
+                    </div>
+                    <button class="search-btn" data-search>
+                        <span class="material-symbols-rounded">search</span> Search
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== PROPERTY ========== -->
+        <section class="property-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Best home in your city</h2>
+                    <a href="#" class="explore-link">Explore more <span class="material-symbols-rounded">arrow_outward</span></a>
+                </div>
+                <p style="margin-bottom: 28px; color: #3d5454;">Lorem ipsum dolor sit amet consectetur. In quisque scelerisque eget id facilisis. Aliquam in libero egestas at.</p>
+
+                <div class="property-grid">
+                    <!-- Card 1 -->
+                    <div class="property-card" data-property>
+                        <div class="property-img">
+                            <img src="./assets/images/property-1.jpg" alt="COVA Home Realty" loading="lazy" />
+                            <span class="property-badge">New</span>
+                            <button class="fav-btn" data-favorite>
+                                <span class="material-symbols-rounded">favorite</span>
+                            </button>
+                        </div>
+                        <div class="property-info">
+                            <div class="property-price">$710.68K</div>
+                            <div class="property-title">COVA Home Realty</div>
+                            <div class="property-address">1901 Thornridge Cir. Shiloh, Hawaii 81063</div>
+                            <div class="property-meta">
+                                <span><span class="material-symbols-rounded meta-icon">bed</span> 3 Bed</span>
+                                <span><span class="material-symbols-rounded meta-icon">bathtub</span> 2 Bath</span>
+                                <span><span class="material-symbols-rounded meta-icon">straighten</span> 1430 sqft</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="property-card" data-property>
+                        <div class="property-img">
+                            <img src="./assets/images/property-2.jpg" alt="Exit Realty" loading="lazy" />
+                        </div>
+                        <div class="property-info">
+                            <div class="property-price">$630.44K</div>
+                            <div class="property-title">Exit Realty</div>
+                            <div class="property-address">2972 Westheimer Rd. Santa Ana, Illinois 85486</div>
+                            <div class="property-meta">
+                                <span><span class="material-symbols-rounded meta-icon">bed</span> 5 Bed</span>
+                                <span><span class="material-symbols-rounded meta-icon">bathtub</span> 4 Bath</span>
+                                <span><span class="material-symbols-rounded meta-icon">straighten</span> 1630 sqft</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="property-card" data-property>
+                        <div class="property-img">
+                            <img src="./assets/images/property-3.jpg" alt="The Real Estate Group" loading="lazy" />
+                        </div>
+                        <div class="property-info">
+                            <div class="property-price">$475.22</div>
+                            <div class="property-title">The Real Estate Group</div>
+                            <div class="property-address">2118 Thornridge Cir. Syracuse, Connecticut 35624</div>
+                            <div class="property-meta">
+                                <span><span class="material-symbols-rounded meta-icon">bed</span> 8 Bed</span>
+                                <span><span class="material-symbols-rounded meta-icon">bathtub</span> 5 Bath</span>
+                                <span><span class="material-symbols-rounded meta-icon">straighten</span> 1240 sqft</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="property-card" data-property>
+                        <div class="property-img">
+                            <img src="./assets/images/property-4.jpg" alt="757 Realty" loading="lazy" />
+                        </div>
+                        <div class="property-info">
+                            <div class="property-price">$576.28K</div>
+                            <div class="property-title">757 Realty</div>
+                            <div class="property-address">4140 Parker Rd. Allentown, New Mexico 31134</div>
+                            <div class="property-meta">
+                                <span><span class="material-symbols-rounded meta-icon">bed</span> 6 Bed</span>
+                                <span><span class="material-symbols-rounded meta-icon">bathtub</span> 6 Bath</span>
+                                <span><span class="material-symbols-rounded meta-icon">straighten</span> 1260 sqft</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div class="property-card" data-property>
+                        <div class="property-img">
+                            <img src="./assets/images/property-5.jpg" alt="Beach Pros Realty" loading="lazy" />
+                        </div>
+                        <div class="property-info">
+                            <div class="property-price">$473.85K</div>
+                            <div class="property-title">Beach Pros Realty Inc.</div>
+                            <div class="property-address">2715 Ash Dr. San Jose, South Dakota 83475</div>
+                            <div class="property-meta">
+                                <span><span class="material-symbols-rounded meta-icon">bed</span> 10 Bed</span>
+                                <span><span class="material-symbols-rounded meta-icon">bathtub</span> 8 Bath</span>
+                                <span><span class="material-symbols-rounded meta-icon">straighten</span> 2350 sqft</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 6 -->
+                    <div class="property-card" data-property>
+                        <div class="property-img">
+                            <img src="./assets/images/property-6.jpg" alt="Keller Williams" loading="lazy" />
+                        </div>
+                        <div class="property-info">
+                            <div class="property-price">$105.55K</div>
+                            <div class="property-title">Keller Williams Elite Town Center</div>
+                            <div class="property-address">3517 W. Gray St. Utica, Pennsylvania 57867</div>
+                            <div class="property-meta">
+                                <span><span class="material-symbols-rounded meta-icon">bed</span> 8 Bed</span>
+                                <span><span class="material-symbols-rounded meta-icon">bathtub</span> 8 Bath</span>
+                                <span><span class="material-symbols-rounded meta-icon">straighten</span> 1950 sqft</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 7 -->
+                    <div class="property-card" data-property>
+                        <div class="property-img">
+                            <img src="./assets/images/property-7.jpg" alt="All Pros Real Estate" loading="lazy" />
+                        </div>
+                        <div class="property-info">
+                            <div class="property-price">$739.65K</div>
+                            <div class="property-title">All Pros Real Estate</div>
+                            <div class="property-address">8502 Preston Rd. Inglewood, Maine 98380</div>
+                            <div class="property-meta">
+                                <span><span class="material-symbols-rounded meta-icon">bed</span> 4 Bed</span>
+                                <span><span class="material-symbols-rounded meta-icon">bathtub</span> 4 Bath</span>
+                                <span><span class="material-symbols-rounded meta-icon">straighten</span> 1580 sqft</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 8 -->
+                    <div class="property-card" data-property>
+                        <div class="property-img">
+                            <img src="./assets/images/property-8.jpg" alt="FIT Realty" loading="lazy" />
+                        </div>
+                        <div class="property-info">
+                            <div class="property-price">$948.55K</div>
+                            <div class="property-title">FIT Realty</div>
+                            <div class="property-address">4517 Washington Ave. Manchester, Kentucky 39495</div>
+                            <div class="property-meta">
+                                <span><span class="material-symbols-rounded meta-icon">bed</span> 3 Bed</span>
+                                <span><span class="material-symbols-rounded meta-icon">bathtub</span> 2 Bath</span>
+                                <span><span class="material-symbols-rounded meta-icon">straighten</span> 1120 sqft</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== FEATURE ========== -->
+        <section class="container feature-section">
+            <div class="feature-block">
+                <div class="feature-img">
+                    <img src="./assets/images/feature-banner-1.jpg" alt="Quality Home Renovations" loading="lazy" />
+                </div>
+                <h3>We Specialize In Quality Home Renovations</h3>
+                <p>Looking to renovate your home to reflect your style and personality? Look no further than our team of experts who specialize in quality home renovations to transform your space into a dream home you'll love. From design to execution.</p>
+                <div class="feature-list">
+                    <span class="item"><span class="material-symbols-rounded feature-icon">check_circle</span> Smart Home</span>
+                    <span class="item"><span class="material-symbols-rounded feature-icon">check_circle</span> Beautiful Scene Around</span>
+                    <span class="item"><span class="material-symbols-rounded feature-icon">check_circle</span> Exceptional lifestyle</span>
+                    <span class="item"><span class="material-symbols-rounded feature-icon">check_circle</span> Complete 24/7 Security</span>
+                </div>
+            </div>
+            <div class="feature-block">
+                <div class="feature-img">
+                    <img src="./assets/images/feature-banner-2.jpg" alt="Historic Home Renovations" loading="lazy" />
+                </div>
+                <h3>We Are Experts In Historic Home Renovations</h3>
+                <p>Looking to renovate your home to reflect your style and personality? Look no further than our team of experts who specialize in quality home renovations to transform your space into a dream home you'll love. From design to execution.</p>
+                <div class="feature-list">
+                    <span class="item"><span class="material-symbols-rounded feature-icon">check_circle</span> Smart Home</span>
+                    <span class="item"><span class="material-symbols-rounded feature-icon">check_circle</span> Beautiful Scene Around</span>
+                    <span class="item"><span class="material-symbols-rounded feature-icon">check_circle</span> Exceptional lifestyle</span>
+                    <span class="item"><span class="material-symbols-rounded feature-icon">check_circle</span> Complete 24/7 Security</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== VIDEO ========== -->
+        <section class="container video-section">
+            <div class="video-placeholder" data-video>
+                <img src="./assets/images/video-card.jpg" alt="Video thumbnail" loading="lazy" />
+                <div class="video-overlay">
+                    <button class="play-btn" aria-label="play video">
+                        <span class="material-symbols-rounded">play_arrow</span> Play
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== STORY ========== -->
+        <section class="container story-section">
+            <div class="story-header">
+                <div>
+                    <h2>Our Customers</h2>
+                    <span class="sub">We Help 1000+ Family Find Their True Home</span>
+                </div>
+                <a href="#" class="explore-link">View All Stories <span class="material-symbols-rounded">arrow_outward</span></a>
+            </div>
+
+            <div class="story-grid">
+                <div class="story-card">
+                    <div class="avatar"><img src="./assets/images/story-avatar-1.jpg" alt="Chris Traeger" loading="lazy" /></div>
+                    <div class="name">Chris Traeger</div>
+                    <div class="stars"><span class="material-symbols-rounded">star</span> 5.0</div>
+                </div>
+                <div class="story-card">
+                    <div class="avatar"><img src="./assets/images/story-avatar-2.jpg" alt="Duke Silver" loading="lazy" /></div>
+                    <div class="name">Duke Silver</div>
+                    <div class="stars"><span class="material-symbols-rounded">star</span> 5.0</div>
+                </div>
+                <div class="story-card">
+                    <div class="avatar"><img src="./assets/images/story-avatar-3.jpg" alt="Tsukasa Aoi" loading="lazy" /></div>
+                    <div class="name">Tsukasa Aoi</div>
+                    <div class="stars"><span class="material-symbols-rounded">star</span> 5.0</div>
+                </div>
+                <div class="story-card">
+                    <div class="avatar"><img src="./assets/images/story-avatar-4.jpg" alt="Freida Varnes" loading="lazy" /></div>
+                    <div class="name">Freida Varnes</div>
+                    <div class="stars"><span class="material-symbols-rounded">star</span> 5.0</div>
+                </div>
+                <div class="story-card">
+                    <div class="avatar"><img src="./assets/images/story-avatar-5.jpg" alt="Carl Lorthner" loading="lazy" /></div>
+                    <div class="name">Carl Lorthner</div>
+                    <div class="stars"><span class="material-symbols-rounded">star</span> 5.0</div>
+                </div>
+                <div class="story-card">
+                    <div class="avatar"><img src="./assets/images/story-avatar-6.jpg" alt="Marci Senter" loading="lazy" /></div>
+                    <div class="name">Marci Senter</div>
+                    <div class="stars"><span class="material-symbols-rounded">star</span> 5.0</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo"><img src="./assets/images/logo.png" width="160" height="auto" alt="logo" /></a>
+                    <p>Lorem ipsum dolor sit amet consectetur. Non bibendum sit non congue pharetra pulvinar leo. Sed ut amet ipsum.</p>
+                </div>
+                <div>
+                    <h4>Quick link</h4>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Buy</a></li>
+                        <li><a href="#">Sell</a></li>
+                        <li><a href="#">Rent</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">About us</a></li>
+                        <li><a href="#">Contact us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms &amp; Conditions</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Get in touch</h4>
+                    <ul>
+                        <li><a href="mailto:hello@wealthome.com">hello@wealthome.com</a></li>
+                        <li>4140 Parker Rd. Allentown, New Mexico 31134</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                Copyright &copy; 2026 <a href="#" style="color: #0b6e4f; text-decoration: none; font-weight: 600;">Wealthome</a>. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+  
+    <script src="script.js"></script>
+</body>
+</html>
